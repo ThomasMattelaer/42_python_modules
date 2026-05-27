@@ -1,0 +1,31 @@
+from ex1 import HealingCreatureFactory, TransformCreatureFactory
+
+if __name__ == "__main__":
+
+    healing_factory = HealingCreatureFactory()
+    sproutling = healing_factory.create_base()
+    bloomelle = healing_factory.create_evolved()
+    print("Testing Creature with Healing Capability\n base:")
+    print(sproutling.describe())
+    print(sproutling.attack())
+    print(sproutling.heal())
+    print(" Evolved:")
+    print(bloomelle.describe())
+    print(bloomelle.attack())
+    print(bloomelle.heal())
+
+    transform_factory = TransformCreatureFactory()
+    base = transform_factory.create_base()
+    evolve = transform_factory.create_evolved()
+    print("\nTesting Creature with Transform Capability\n base:")
+    print(base.describe())
+    print(base.attack())
+    print(base.transform())
+    print(base.attack())
+    print(base.revert())
+    print(" Evolved:")
+    print(evolve.describe())
+    print(evolve.attack())
+    print(evolve.transform())
+    print(evolve.attack())
+    print(evolve.revert())
